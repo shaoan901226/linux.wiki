@@ -1,3 +1,2 @@
 # Linux 學習筆記
-
-Welcome to the linux wiki!
+老師好，我是資工二110910518黃紹安，這是我的學期筆記。
