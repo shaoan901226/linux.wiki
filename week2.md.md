@@ -6,5 +6,5 @@
 ```
 halt -p
 poweroff
-shutdown
+shutdown (如果想立即關閉機器，你應該使用shutdown )
 ```
