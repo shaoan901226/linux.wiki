@@ -8,3 +8,4 @@ halt -p
 poweroff
 shutdown (如果想立即關閉機器，你應該使用shutdown )
 ```
+su (切換成超級使用者)
