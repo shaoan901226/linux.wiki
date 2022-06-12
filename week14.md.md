@@ -9,7 +9,6 @@ https://www.ibm.com/docs/zh-tw/aix/7.1?topic=shell-list-bourne-built-in-commands
 
 https://blog.gtwang.org/linux/linux-pstree-command-tutorial/
 ## 上課截圖
-
 ![image](https://user-images.githubusercontent.com/79679538/173232695-4abb8344-f68d-4261-9ccf-1c69b3c119cb.png)
 
 ![image](https://user-images.githubusercontent.com/79679538/173232705-a5ab5661-f98d-4e78-9ff7-8b56b0e9a30f.png)
