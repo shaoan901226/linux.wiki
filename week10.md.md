@@ -10,7 +10,7 @@
 
 ## 網站分享
 https://blog.gtwang.org/linux/unix-linux-find-command-examples/
-##相關指令
+## 相關指令
 find . -type f -name "*.txt" -exec rm -f {} \;
 
 ![image](https://user-images.githubusercontent.com/79679538/173229487-04cbb0a7-0ee1-4e40-9ddf-6abc0b4c21b5.png)
