@@ -16,6 +16,7 @@ CentOS Linux 是源自於 Red Hat Enterprise Linux（RHEL）的 Linux 發行版�
 CentOS 與 RHEL 的主要差異在於 CentOS 不包含封閉原始碼的軟體，並且將不能自由使用的商標移除，除此之外兩者非常接近，都可以使用 Fedora EPEL 來補足本身沒有收的軟體。
 
 ```安裝步驟```
+
 ```STEP1```
 首先從 [CentOS 的官方網站](https://www.centos.org/)下載最新的 CentOS 7 ISO 影像檔，並燒錄成安裝光碟。
 
