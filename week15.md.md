@@ -15,6 +15,7 @@
 ```
 殭屍行程:沒有做任何事, 只是佔著並耗用系統資源 就是 僵屍程序 (Zombie Process)
 Zombie Process 會占用 行程ID ， 造成系統不能把ID 讓給其他行程 。
+
 孤兒行程:在作業系統領域中，孤兒行程(Orphan Process)指的是在其[父行程]執行完成或被[終止]後仍繼續執行的一類[行程]。
 ```
 參考網站:https://ithelp.ithome.com.tw/articles/10251514
