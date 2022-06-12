@@ -16,9 +16,6 @@ find 以檔案名稱為主 (filename)
 grep 檔案內容 (content)
 ## 認識檔案與目錄
 ![image](https://user-images.githubusercontent.com/79679538/173231120-235251ea-0cb1-458e-8a79-0c9dc260bd10.png)
-
-w : create sub-dirctory, delete files, change names for files or subdirectories
-
 ## 網站分享
 https://snapcraft.io/install/john-the-ripper/centos
 
